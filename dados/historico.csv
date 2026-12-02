@@ -168,3 +168,16 @@ data,categoria,chave,nome,valor,unidade,var_dia_pct,var_semana_pct,var_mes_pct
 2026-11-30,macro,ipca,IPCA (mês),0.14,%,,,
 2026-11-30,macro,selic,Selic (meta),13.75,% a.a.,,,
 2026-11-30,macro,usd_brl,Dólar (PTAX venda),5.5501,R$,0.1281,,4.0397
+2026-12-02,agro,CT=F,Algodão,86.4300,¢/libra,5.4539,11.4794,10.1019
+2026-12-02,agro,KC=F,Café (Arábica),267.2500,¢/libra,-1.9985,-2.5879,-6.3759
+2026-12-02,agro,LE=F,Boi gordo (CME),224.7000,¢/libra,0.5369,0.0668,-1.1330
+2026-12-02,agro,SB=F,Açúcar (nº 11),18.3000,¢/libra,-2.0343,3.9182,-6.0092
+2026-12-02,agro,ZC=F,Milho,464.0000,¢/bushel,4.0359,6.9124,3.6293
+2026-12-02,agro,ZS=F,Soja,1283.0000,¢/bushel,0.9441,3.9708,4.9703
+2026-12-02,agro,ZW=F,Trigo,602.7500,¢/bushel,6.7759,5.7920,-0.1243
+2026-12-02,energia,CL=F,Petróleo WTI,87.7100,US$/barril,1.5045,6.8982,-15.7607
+2026-12-02,indice,^BVSP,Ibovespa,174631.0000,pontos,-2.0841,6.4239,2.1198
+2026-12-02,macro,eur_brl,Euro (venda),6.0553,R$,0.2683,,1.7441
+2026-12-02,macro,ipca,IPCA (mês),0.14,%,,,
+2026-12-02,macro,selic,Selic (meta),13.75,% a.a.,,,
+2026-12-02,macro,usd_brl,Dólar (PTAX venda),5.5686,R$,0.3333,,4.2419
