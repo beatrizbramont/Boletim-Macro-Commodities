@@ -207,16 +207,16 @@ data,categoria,chave,nome,valor,unidade,var_dia_pct,var_semana_pct,var_mes_pct
 2026-12-04,macro,ipca,IPCA (mês),0.14,%,,,
 2026-12-04,macro,selic,Selic (meta),13.75,% a.a.,,,
 2026-12-04,macro,usd_brl,Dólar (PTAX venda),5.6934,R$,1.5500,,3.6388
-2026-12-08,agro,CT=F,Algodão,89.6600,¢/libra,2.9392,9.3948,14.7868
-2026-12-08,agro,KC=F,Café (Arábica),267.8000,¢/libra,-1.5260,-1.7969,-4.2717
-2026-12-08,agro,LE=F,Boi gordo (CME),222.0250,¢/libra,1.5900,-0.6600,1.8463
-2026-12-08,agro,SB=F,Açúcar (nº 11),17.6000,¢/libra,-2.6549,-5.7816,-4.7103
-2026-12-08,agro,ZC=F,Milho,458.0000,¢/bushel,3.0371,3.9728,3.0951
-2026-12-08,agro,ZS=F,Soja,1254.7500,¢/bushel,-0.2583,-0.4956,5.1540
-2026-12-08,agro,ZW=F,Trigo,579.5000,¢/bushel,3.9462,3.3898,-3.1746
-2026-12-08,energia,CL=F,Petróleo WTI,81.1300,US$/barril,-2.4293,-1.5413,-7.9324
-2026-12-08,indice,^BVSP,Ibovespa,168866.7812,pontos,-0.8329,-5.3161,0.7775
-2026-12-08,macro,eur_brl,Euro (venda),6.1617,R$,-0.1798,,0.1105
+2026-12-08,agro,CT=F,Algodão,88.4700,¢/libra,0.8435,2.3603,12.4000
+2026-12-08,agro,KC=F,Café (Arábica),269.9500,¢/libra,-1.1534,1.0103,-2.5979
+2026-12-08,agro,LE=F,Boi gordo (CME),219.7750,¢/libra,0.2737,-2.1918,2.5070
+2026-12-08,agro,SB=F,Açúcar (nº 11),17.6000,¢/libra,-0.1135,-3.8251,-5.1724
+2026-12-08,agro,ZC=F,Milho,453.5000,¢/bushel,2.3125,1.6816,3.0682
+2026-12-08,agro,ZS=F,Soja,1264.5000,¢/bushel,0.7770,-0.5114,7.0703
+2026-12-08,agro,ZW=F,Trigo,580.7500,¢/bushel,5.0656,2.8787,-3.0872
+2026-12-08,energia,CL=F,Petróleo WTI,82.2700,US$/barril,0.8334,-4.7911,-9.1140
+2026-12-08,indice,^BVSP,Ibovespa,167726.1719,pontos,-0.6756,-3.9540,0.9231
+2026-12-08,macro,eur_brl,Euro (venda),6.2783,R$,1.8923,,2.3808
 2026-12-08,macro,ipca,IPCA (mês),0.14,%,,,
 2026-12-08,macro,selic,Selic (meta),13.75,% a.a.,,,
-2026-12-08,macro,usd_brl,Dólar (PTAX venda),5.6706,R$,-0.4005,,3.5197
+2026-12-08,macro,usd_brl,Dólar (PTAX venda),5.7726,R$,1.7988,,5.6846
