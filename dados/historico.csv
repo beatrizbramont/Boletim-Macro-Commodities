@@ -233,3 +233,12 @@ data,categoria,chave,nome,valor,unidade,var_dia_pct,var_semana_pct,var_mes_pct
 2026-12-10,macro,ipca,IPCA (mês),0.14,%,,,
 2026-12-10,macro,selic,Selic (meta),13.75,% a.a.,,,
 2026-12-10,macro,usd_brl,Dólar (PTAX venda),5.6853,R$,-1.5123,,3.3447
+2026-12-11,agro,CT=F,Algodão,89.0200,¢/libra,-2.4866,2.2044,13.1275
+2026-12-11,agro,KC=F,Café (Arábica),275.1000,¢/libra,-1.3094,-0.0908,0.5482
+2026-12-11,agro,LE=F,Boi gordo (CME),221.4750,¢/libra,1.9800,0.3057,2.4399
+2026-12-11,agro,SB=F,Açúcar (nº 11),17.4600,¢/libra,-1.3559,-3.8017,-4.1186
+2026-12-11,agro,ZC=F,Milho,443.2500,¢/bushel,2.6636,-0.2812,-1.2806
+2026-12-11,agro,ZS=F,Soja,1264.7500,¢/bushel,-0.5700,0.5366,3.2871
+2026-12-11,agro,ZW=F,Trigo,558.7500,¢/bushel,3.2810,0.2242,-5.7360
+2026-12-11,energia,CL=F,Petróleo WTI,80.0900,US$/barril,-2.2220,-3.6801,-6.9154
+2026-12-11,indice,^BVSP,Ibovespa,165566.0000,pontos,-1.5145,-3.0093,-3.8726
